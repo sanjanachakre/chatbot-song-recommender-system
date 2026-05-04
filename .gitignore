@@ -1,0 +1,9 @@
+# Project exclude paths
+
+# Virtual environments
+.venv/
+
+venv38/
+.idea/
+db.sqlite3
+
